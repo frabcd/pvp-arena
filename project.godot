@@ -1,0 +1,23 @@
+; Engine configuration file.
+; It's best edited using the editor.
+
+config_version=5
+
+[application]
+config/name="PvP Arena"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.2", "ForwardPlus")
+
+[rendering]
+anti_aliasing/quality/msaa_2d=2
+
+[input]
+move_up={"deadzone":0.5,"events":[{"type":"InputEventKey","keycode":87}]}
+move_down={"deadzone":0.5,"events":[{"type":"InputEventKey","keycode":83}]}
+move_left={"deadzone":0.5,"events":[{"type":"InputEventKey","keycode":65}]}
+move_right={"deadzone":0.5,"events":[{"type":"InputEventKey","keycode":68}]}
+basic_attack={"deadzone":0.5,"events":[{"type":"InputEventMouseButton","button_index":1}]}
+skill_q={"deadzone":0.5,"events":[{"type":"InputEventKey","keycode":81}]}
+skill_e={"deadzone":0.5,"events":[{"type":"InputEventKey","keycode":69}]}
+skill_r={"deadzone":0.5,"events":[{"type":"InputEventKey","keycode":82}]}
+
